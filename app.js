@@ -729,8 +729,8 @@ let isHindi = false;
 
 // Language translations (simplified)
 const translations = {
-  'SkillForge': {
-    en: 'SkillForge',
+  'SkillMarg': {
+    en: 'SkillMarg',
     hi: 'कौशलकोश'
   },
   'Learner': {
